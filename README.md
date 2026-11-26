@@ -4,7 +4,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](https://www.python.org/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-0.92%2B-009688.svg)](https://fastapi.tiangolo.com/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-0.92%2B-009688.svg)](https://fastapi.tiangolo.com/) [![Lead2Meeting CI](https://github.com/sismax01/lead2meeting/actions/workflows/ci.yml/badge.svg)](https://github.com/sismax01/lead2meeting/actions/workflows/ci.yml)
 
 B2B service companies lose high-intent prospects when inbound inquiries sit uncontacted, duplicate submissions fragment context, calendar invites fail to sync, prospects forget to accept calendar holds, or webhook integrations silently error out.
 
